@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# stwo 2.3.0 (git 3e233e8f) pins this nightly in its own rust-toolchain.toml.
+[toolchain]
+channel = "nightly-2026-01-15"
+profile = "minimal"
